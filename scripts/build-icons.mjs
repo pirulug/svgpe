@@ -224,6 +224,32 @@ export default { icons, replace };
 `;
 }
 
+function generateDts(allVariants) {
+  const iconNames = allVariants.map((i) => JSON.stringify(i.name)).join(' | ') || 'string';
+  return `export type SvgpeIconName = ${iconNames};
+
+export interface SvgpeIcon {
+  name: SvgpeIconName;
+  label: string;
+  tags: string[];
+  viewBox: string;
+  contents: string;
+  attrs: Record<string, string | number>;
+  toSvg(attrs?: Record<string, string | number | boolean | undefined>): string;
+}
+
+export declare const icons: Record<SvgpeIconName, SvgpeIcon>;
+export declare function replace(attrs?: Record<string, string | number | boolean | undefined>): void;
+
+declare const svgpe: {
+  icons: typeof icons;
+  replace: typeof replace;
+};
+
+export default svgpe;
+`;
+}
+
 async function readJsonSafe(filePath) {
   try {
     const raw = await fs.readFile(filePath, 'utf8');
@@ -461,11 +487,13 @@ async function main() {
   const css = generateCss(allVariants, { prefix });
   const umd = generateUmdBundle(allVariants, { prefix });
   const esm = generateEsmBundle(allVariants, { prefix });
+  const dts = generateDts(allVariants);
 
   await Promise.all([
     fs.writeFile(path.join(DIST_CSS, 'svgpe.css'), css, 'utf8'),
     fs.writeFile(path.join(DIST_DIR, 'svgpe.js'), umd, 'utf8'),
     fs.writeFile(path.join(DIST_DIR, 'svgpe.esm.js'), esm, 'utf8'),
+    fs.writeFile(path.join(DIST_DIR, 'svgpe.d.ts'), dts, 'utf8'),
   ]);
 
   const manifest = {

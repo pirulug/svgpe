@@ -1,13 +1,15 @@
 {
-  "name": "svgpe",
+  "name": "@pirulug/svgpe",
   "version": "0.1.0",
   "description": "Librería de íconos vectoriales SVG de marcas, bancos, entidades estatales, ministerios y municipalidades del Perú, preservando colores oficiales y degradados.",
   "type": "module",
   "main": "./dist/svgpe.js",
   "module": "./dist/svgpe.esm.js",
+  "types": "./dist/svgpe.d.ts",
   "style": "./dist/css/svgpe.css",
   "exports": {
     ".": {
+      "types": "./dist/svgpe.d.ts",
       "import": "./dist/svgpe.esm.js",
       "require": "./dist/svgpe.js",
       "default": "./dist/svgpe.esm.js"
@@ -20,14 +22,19 @@
   "files": [
     "dist/svgpe.js",
     "dist/svgpe.esm.js",
+    "dist/svgpe.d.ts",
     "dist/css",
     "dist/svg",
     "dist/icons-manifest.json"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build:icons": "node scripts/build-icons.mjs",
     "dev": "pnpm build:icons && node scripts/dev-server.mjs",
-    "build": "pnpm build:icons"
+    "build": "pnpm build:icons",
+    "prepublishOnly": "node scripts/build-icons.mjs"
   },
   "keywords": [
     "svgpe",

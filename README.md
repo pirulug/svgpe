@@ -5,6 +5,23 @@ Librería de íconos vectoriales peruanos con sus colores oficiales y degradados
 - **Modo JavaScript (`replace()`)**: `<i data-sp="yape"></i>` + `svgpe.replace()`
 - **Modo solo CSS**: `<i class="sp sp-yape"></i>`
 
+## Instalación
+
+```bash
+npm install @pirulug/svgpe
+# o
+pnpm add @pirulug/svgpe
+```
+
+También disponible vía CDN (jsDelivr):
+
+```html
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/@pirulug/svgpe/dist/svgpe.js"></script>
+<!-- CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@pirulug/svgpe/dist/css/svgpe.css" />
+```
+
 ## Uso rápido
 
 ### Opción 1: Modo JavaScript (`replace()`)
@@ -16,7 +33,7 @@ Librería de íconos vectoriales peruanos con sus colores oficiales y degradados
     <i data-sp="yape"></i>
     <i data-sp="yape" width="40" height="40" class="mi-clase"></i>
 
-    <script src="dist/svgpe.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@pirulug/svgpe/dist/svgpe.js"></script>
     <script>
       svgpe.replace();
     </script>
@@ -27,17 +44,17 @@ Librería de íconos vectoriales peruanos con sus colores oficiales y degradados
 También puedes usar la API programática (ESM o global):
 
 ```js
-import svgpe from 'svgpe';
+import svgpe from '@pirulug/svgpe';
 
 const svg = svgpe.icons.yape.toSvg({ width: 32, height: 32 });
 ```
 
 ### Opción 2: Modo solo CSS
 
-Incluye `dist/css/svgpe.css` junto con `dist/svg/` (sin JavaScript):
+Importa el CSS desde tu bundler (`import '@pirulug/svgpe/css';`) o inclúyelo directamente:
 
 ```html
-<link rel="stylesheet" href="dist/css/svgpe.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@pirulug/svgpe/dist/css/svgpe.css" />
 
 <i class="sp sp-yape"></i>
 <span class="sp sp-yape sp-2x"></span>
