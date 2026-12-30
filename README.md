@@ -126,3 +126,9 @@ Usa un lienzo horizontal si el logo incluye texto (o cuadrado `512 × 512 px` si
 ## Contribuir
 
 ¿Quieres agregar nuevos íconos peruanos? Revisa la guía completa en [CONTRIBUTING.md](./CONTRIBUTING.md) y las listas de pendientes en [ICONS.md](./ICONS.md) y [MUNICIPALIDADES.md](./MUNICIPALIDADES.md).
+
+Repositorio oficial: https://github.com/pirulug/svgpe
+
+## Licencia
+
+Distribuido bajo la licencia [MIT](./LICENSE).

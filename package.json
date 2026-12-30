@@ -41,6 +41,15 @@
     "gobpe",
     "bcp"
   ],
+  "author": "Pirulug",
+  "homepage": "https://github.com/pirulug/svgpe#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pirulug/svgpe.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pirulug/svgpe/issues"
+  },
   "license": "MIT",
   "devDependencies": {
     "svgo": "^3.3.2"
