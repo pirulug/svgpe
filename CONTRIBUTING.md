@@ -1,10 +1,14 @@
 # Guía de Contribución — svgpe
 
-¡Gracias por tu interés en contribuir a **svgpe**! Toda ayuda para sumar marcas, bancos, entidades estatales, ministerios, municipalidades y símbolos peruanos es bienvenida.
+¡Gracias por tu interés en contribuir a **svgpe**! Toda ayuda para sumar marcas, empresas públicas y privadas, bancos, universidades e institutos (públicos y privados), entidades estatales, ministerios, municipalidades y símbolos peruanos es bienvenida.
 
-## Antes de empezar
+## ¿Qué íconos se pueden agregar?
 
-Revisa qué íconos aún están pendientes en:
+- **Única restricción:** que la marca, empresa, institución o entidad sea **peruana** (pública o privada).
+- Se aceptan **universidades e institutos** (públicos y privados), **empresas públicas y privadas**, startups, bancos, fintech, ministerios, gobiernos regionales, municipalidades, medios, transporte, retail y cultura peruana.
+- **No es necesario que figure en las listas:** si el ícono que quieres aportar aún no está en [ICONS.md](./ICONS.md) ni en [MUNICIPALIDADES.md](./MUNICIPALIDADES.md), puedes agregarlo igual en tu Pull Request.
+
+También puedes revisar los íconos sugeridos o pendientes en:
 
 - [ICONS.md](./ICONS.md) — Empresas, bancos, fintech, ministerios, entidades del Estado y cultura peruana.
 - [MUNICIPALIDADES.md](./MUNICIPALIDADES.md) — Gobiernos Regionales, Municipalidades Provinciales y Distritales del Perú.
@@ -47,6 +51,7 @@ Categorías disponibles (definidas en [icons.json](./icons.json)):
 | `bancos` | Bancos y Cajas |
 | `estado` | Estado, Ministerios y Gobierno |
 | `municipalidades` | Gobiernos Regionales y Municipalidades |
+| `educacion` | Universidades e Institutos (públicos y privados) |
 | `telecom` | Telecomunicaciones |
 | `retail` | Retail, Supermercados y Farmacias |
 | `servicios` | Transporte, Envíos y Servicios |

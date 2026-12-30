@@ -5,6 +5,7 @@
     { "id": "bancos", "label": "Bancos y Cajas" },
     { "id": "estado", "label": "Estado y Gobierno" },
     { "id": "municipalidades", "label": "Municipalidades" },
+    { "id": "educacion", "label": "Educación" },
     { "id": "telecom", "label": "Telecomunicaciones" },
     { "id": "retail", "label": "Retail y Farmacias" },
     { "id": "servicios", "label": "Transporte y Servicios" },
