@@ -1,0 +1,48 @@
+{
+  "name": "svgpe",
+  "version": "0.1.0",
+  "description": "Librería de íconos vectoriales SVG de marcas, bancos, entidades estatales, ministerios y municipalidades del Perú, preservando colores oficiales y degradados.",
+  "type": "module",
+  "main": "./dist/svgpe.js",
+  "module": "./dist/svgpe.esm.js",
+  "style": "./dist/css/svgpe.css",
+  "exports": {
+    ".": {
+      "import": "./dist/svgpe.esm.js",
+      "require": "./dist/svgpe.js",
+      "default": "./dist/svgpe.esm.js"
+    },
+    "./css": "./dist/css/svgpe.css",
+    "./css/svgpe.css": "./dist/css/svgpe.css",
+    "./svg/*": "./dist/svg/*",
+    "./manifest": "./dist/icons-manifest.json"
+  },
+  "files": [
+    "dist/svgpe.js",
+    "dist/svgpe.esm.js",
+    "dist/css",
+    "dist/svg",
+    "dist/icons-manifest.json"
+  ],
+  "scripts": {
+    "build:icons": "node scripts/build-icons.mjs",
+    "dev": "pnpm build:icons && node scripts/dev-server.mjs",
+    "build": "pnpm build:icons"
+  },
+  "keywords": [
+    "svgpe",
+    "icons",
+    "svg",
+    "peru",
+    "peruvian",
+    "yape",
+    "sunat",
+    "plin",
+    "gobpe",
+    "bcp"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "svgo": "^3.3.2"
+  }
+}

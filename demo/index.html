@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>svgpe · Íconos Peruanos</title>
+    <link rel="icon" href="./assets/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="./assets/favicon/site.webmanifest" />
+    <link rel="stylesheet" href="../dist/css/svgpe.css" />
+    <link rel="stylesheet" href="./css/app.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="menu-toggle" type="button" class="icon-btn mobile-only" aria-label="Abrir menú">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+
+        <a href="#" id="brand-home" class="brand">
+          <img src="./assets/favicon/favicon-32x32.png" alt="" class="brand-logo" width="24" height="24" />
+          <span class="brand-name">svgpe</span>
+          <span class="version-pill">v0.1.0</span>
+        </a>
+      </div>
+
+      <div class="topbar-right">
+        <label class="mode-pill" title="Alternar entre modo JS (replace) y modo solo CSS">
+          <input id="css-mode-toggle" type="checkbox" />
+          <span>Modo CSS</span>
+        </label>
+
+        <button id="top-fav-btn" type="button" class="icon-btn" title="Ver favoritos" aria-label="Ver favoritos">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span id="top-fav-count" class="badge-dot hidden">0</span>
+        </button>
+
+        <button id="theme-toggle" type="button" class="icon-btn" title="Cambiar tema" aria-label="Cambiar tema">
+          <span id="theme-icon">☾</span>
+        </button>
+
+        <button id="open-usage-btn" type="button" class="btn btn-primary btn-sm">
+          Cómo usar
+        </button>
+      </div>
+    </header>
+
+    <div class="app-shell">
+      <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+
+      <aside id="sidebar" class="sidebar" aria-label="Navegación y categorías">
+        <nav class="sidebar-nav">
+          <button type="button" class="nav-item active" data-view="all">
+            <span class="nav-item-label">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              <span>Inicio</span>
+            </span>
+            <span id="nav-all-count" class="nav-count">0</span>
+          </button>
+
+          <button type="button" class="nav-item" data-view="favorites">
+            <span class="nav-item-label">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              <span>Favoritos</span>
+            </span>
+            <span id="nav-fav-count" class="nav-count">0</span>
+          </button>
+
+          <button id="sidebar-usage-btn" type="button" class="nav-item">
+            <span class="nav-item-label">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <span>Instalación y uso</span>
+            </span>
+          </button>
+        </nav>
+
+        <div class="sidebar-divider"></div>
+        <div class="sidebar-heading">Categorías</div>
+        <div id="category-list" class="category-list" role="tablist" aria-label="Categorías"></div>
+
+        <div class="sidebar-footer">
+          <span class="flag-mini" aria-hidden="true"></span>
+          <span>Hecho para Perú</span>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <div class="search-header">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Buscar íconos peruanos (yape, sunat, gobpe, plin, banco...)"
+              autocomplete="off"
+            />
+            <kbd class="kbd-hint">Ctrl K</kbd>
+          </div>
+        </div>
+
+        <div class="workspace-toolbar">
+          <div class="view-heading">
+            <h1 id="view-title">Todos</h1>
+            <span id="view-count" class="view-count">0 SVG</span>
+          </div>
+
+          <button id="sort-toggle" type="button" class="sort-btn" title="Cambiar orden alfabético">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 16 4 4 4-4"/><path d="M7 20V4"/><path d="m21 8-4-4-4 4"/><path d="M17 4v16"/></svg>
+            <span id="sort-label">Ordenar A–Z</span>
+          </button>
+        </div>
+
+        <ul id="icons-list" class="icons-grid" aria-live="polite"></ul>
+
+        <div id="empty-state" class="empty-state hidden">
+          No se encontraron íconos para esta vista o búsqueda.
+        </div>
+      </main>
+    </div>
+
+    <!-- Modal de detalle del ícono -->
+    <dialog id="icon-modal" class="modal">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <h2 id="modal-name"></h2>
+            <p id="modal-meta" class="muted"></p>
+          </div>
+          <button id="modal-close" type="button" class="icon-btn" aria-label="Cerrar">✕</button>
+        </div>
+
+        <div class="modal-body">
+          <div class="modal-left">
+            <div class="modal-switches">
+              <div id="modal-variant-switch" class="variant-switch hidden">
+                <button type="button" class="variant-btn active" data-variant="main">Logo</button>
+                <button type="button" class="variant-btn" data-variant="fav">Fav</button>
+              </div>
+              <div id="modal-tone-switch" class="variant-switch hidden">
+                <button type="button" class="variant-btn active" data-tone="light">Claro</button>
+                <button type="button" class="variant-btn" data-tone="dark">Oscuro</button>
+              </div>
+            </div>
+
+            <div class="preview-canvas">
+              <div id="modal-glyph" class="preview-glyph"></div>
+            </div>
+
+            <div class="examples-box">
+              <div class="examples-title">Ejemplos de uso</div>
+              <div class="examples-stack">
+                <div class="ex-navbar">
+                  <span id="ex-h" class="ex-icon ex-icon-lg"></span>
+                  <span class="ex-nav-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </span>
+                </div>
+                <div class="examples-row">
+                  <button type="button" class="btn btn-outline btn-sm ex-btn-wrap">
+                    <span id="ex-btn" class="ex-icon ex-icon-md"></span>
+                    <span>Continuar</span>
+                  </button>
+                  <span class="ex-badge">
+                    <span id="ex-badge" class="ex-icon ex-icon-sm"></span>
+                    <span>Oficial</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-right">
+            <div class="field-group">
+              <label>HTML con JS (<code>svgpe.replace()</code>)</label>
+              <div class="code-line">
+                <code id="code-data"></code>
+                <button type="button" class="btn-copy-sm" data-copy-id="code-data">Copiar</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label>HTML solo CSS</label>
+              <div class="code-line">
+                <code id="code-css"></code>
+                <button type="button" class="btn-copy-sm" data-copy-id="code-css">Copiar</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label>SVG inline</label>
+              <div class="code-line">
+                <code id="code-svg"></code>
+                <button type="button" class="btn-copy-sm" data-copy-id="code-svg">Copiar</button>
+              </div>
+            </div>
+
+            <div class="modal-actions">
+              <a id="modal-website" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline hidden">Sitio web ↗</a>
+              <button id="download-svg" type="button" class="btn btn-primary">Descargar SVG</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Modal de instalación y uso -->
+    <dialog id="usage-modal" class="modal">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <h2>Instalación y uso</h2>
+            <p class="muted">Dos formas de usar svgpe conservando colores y degradados oficiales.</p>
+          </div>
+          <button id="usage-close" type="button" class="icon-btn" aria-label="Cerrar">✕</button>
+        </div>
+
+        <div class="usage-modal-body">
+          <div class="usage-card">
+            <h3>Opción 1: Modo JavaScript (<code>replace()</code>)</h3>
+            <p class="muted">Incluye <code>dist/svgpe.js</code> y reemplaza cada <code>[data-sp]</code> por su SVG inline.</p>
+            <div class="code-block">
+              <pre><code id="install-js">&lt;i data-sp="yape"&gt;&lt;/i&gt;
+&lt;i data-sp="gobpe" width="120" height="38"&gt;&lt;/i&gt;
+
+&lt;script src="dist/svgpe.js"&gt;&lt;/script&gt;
+&lt;script&gt;
+  svgpe.replace();
+&lt;/script&gt;</code></pre>
+              <button type="button" class="btn-copy-sm" data-copy-id="install-js">Copiar</button>
+            </div>
+          </div>
+
+          <div class="usage-card">
+            <h3>Opción 2: Modo solo CSS</h3>
+            <p class="muted">Sin JavaScript: enlaza <code>dist/css/svgpe.css</code> junto con <code>dist/svg/</code>.</p>
+            <div class="code-block">
+              <pre><code id="install-css">&lt;link rel="stylesheet" href="dist/css/svgpe.css" /&gt;
+
+&lt;i class="sp sp-yape"&gt;&lt;/i&gt;
+&lt;span class="sp sp-gobpe sp-2x"&gt;&lt;/span&gt;</code></pre>
+              <button type="button" class="btn-copy-sm" data-copy-id="install-css">Copiar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="../dist/svgpe.js"></script>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

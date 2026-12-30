@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW 2026 (Versión OEM) -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="512px" height="512px" version="1.1" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd"
+viewBox="0 0 51200 51200"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+    <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="7890" y1="44805" x2="44045" y2="9412">
+     <stop offset="0" stop-opacity="1" stop-color="#0581F6"/>
+     <stop offset="0.0666667" stop-opacity="1" stop-color="#0891EE"/>
+     <stop offset="0.219608" stop-opacity="1" stop-color="#0BA1E6"/>
+     <stop offset="0.509804" stop-opacity="1" stop-color="#13CCD1"/>
+     <stop offset="1" stop-opacity="1" stop-color="#16DEC8"/>
+    </linearGradient>
+ </defs>
+ <g id="Capa_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g>
+   <path fill="url(#id0)" d="M25693 412c13807,0 25000,11176 25000,24962 0,13786 -11193,24962 -25000,24962 -3021,0 -5700,-533 -8389,-1486 -2730,-967 -5185,-731 -7261,-243 -1035,243 -1888,637 -2810,801 -798,141 -1577,79 -2325,-193 -720,-263 -1412,-723 -2061,-1385 -2442,-2491 -701,-5221 -234,-8063 310,-1886 199,-4064 -550,-6223 -888,-2560 -1370,-5309 -1370,-8170 0,-13786 11192,-24962 25000,-24962z"/>
+   <g>
+    <path fill="white" d="M8565 21045l0 13732c0,0 932,2794 3035,721l90 -3636c0,0 331,-901 1322,-811 0,0 2194,661 3877,30 3677,-1379 4120,-6581 2141,-9608 -1151,-1760 -3479,-2500 -6288,-1389 0,0 -781,300 -2013,-181 -1232,-480 -2074,391 -2164,992l0 150zm5709 541c1527,0 2765,1789 2765,3996 0,2208 -1238,3997 -2765,3997 -1526,0 -2764,-1789 -2764,-3997 0,-2207 1238,-3996 2764,-3996z"/>
+   </g>
+   <path fill="white" d="M22356 31328l2624 0c140,0 254,-111 254,-247l0 -15170c0,-136 -114,-247 -254,-247l-2624 0c-140,0 -254,111 -254,247l0 15170c0,136 114,247 254,247z"/>
+   <path fill="white" d="M27709 19972l2624 0c140,0 254,114 254,254l0 10848c0,139 -114,254 -254,254l-2624 0c-140,0 -254,-115 -254,-254l0 -10848c0,-140 114,-254 254,-254z"/>
+   <ellipse fill="#FA78C5" cx="28990" cy="17473" rx="1584" ry="1535"/>
+   <path fill="white" d="M35993 23281l0 6966c0,616 -504,1120 -1121,1120l-818 0c-616,0 -1121,-504 -1121,-1120l0 -6230c-104,-1860 -572,-4697 2458,-3917 1808,400 1796,-48 3199,-337 874,-180 2519,-307 3535,935 798,975 690,1472 690,2583l0 6966c0,616 -504,1120 -1121,1120l-818 0c-616,0 -1121,-504 -1121,-1120l0 -6966c0,-1074 -891,-1864 -2002,-1822 -1018,39 -1760,1014 -1760,1822z"/>
+  </g>
+ </g>
+</svg>

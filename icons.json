@@ -1,0 +1,13 @@
+{
+  "prefix": "sp",
+  "categories": [
+    { "id": "pagos", "label": "Pagos y Fintech" },
+    { "id": "bancos", "label": "Bancos y Cajas" },
+    { "id": "estado", "label": "Estado y Gobierno" },
+    { "id": "municipalidades", "label": "Municipalidades" },
+    { "id": "telecom", "label": "Telecomunicaciones" },
+    { "id": "retail", "label": "Retail y Farmacias" },
+    { "id": "servicios", "label": "Transporte y Servicios" },
+    { "id": "peru", "label": "Identidad Peruana" }
+  ]
+}
